@@ -1,0 +1,11 @@
+# Copy to .dev.vars for local Wrangler development
+OIDC_ISSUER_URL=https://keycloak.example.com/realms/studio
+OIDC_CLIENT_ID=studio-task-panel
+OIDC_CLIENT_SECRET=replace-with-keycloak-client-secret
+OIDC_REDIRECT_URI=http://localhost:5173/api/auth/callback
+OIDC_SCOPES=openid profile email roles
+OIDC_ADMIN_ROLES=admin,studio-admin
+INITIAL_ADMIN_EMAILS=
+SESSION_SECRET=replace-with-at-least-32-char-random-secret-key
+# Set DEV_AUTH_BYPASS=true ONLY in local development to enable quick test account login without a live Keycloak server
+DEV_AUTH_BYPASS=false

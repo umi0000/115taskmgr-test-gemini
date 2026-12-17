@@ -1,0 +1,23 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "studio-task-panel",
+  "main": "src/server/index.ts",
+  "compatibility_date": "2025-03-01",
+  "keep_vars": true,
+  "build": {
+    "command": "npm run build"
+  },
+  "assets": {
+    "directory": "./dist/client",
+    "not_found_handling": "single-page-application",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "studio-task-db",
+      "migrations_dir": "drizzle"
+    }
+  ]
+}
